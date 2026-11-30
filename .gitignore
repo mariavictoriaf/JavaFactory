@@ -1,0 +1,7 @@
+bin/
+bin-test/
+target/
+*.log
+.metadata/
+.DS_Store
+*.factory
