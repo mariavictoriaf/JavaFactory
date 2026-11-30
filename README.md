@@ -11,7 +11,7 @@ microservice, and event-driven simulation with Kafka.
 ## Requirements
 
 - Java 17 or later and Eclipse IDE for Java Developers (it includes Maven support).
-- Apache Kafka 3.8.1 (`kafka_2.13-3.8.1`), which needs Zookeeper. On Windows I run it in WSL.
+- Apache Kafka 3.8.1 (`kafka_2.13-3.8.1`), which needs Zookeeper. 
 - The Kafka client jars (`kafka-clients` and `slf4j-api`) are already in `fr.tp.inf112.projects.robotsim/libs/kafka`.
 
 ## Kafka
@@ -40,11 +40,10 @@ If the broker does not start because of the `/tmp/kafka-logs` folder, delete tha
    Wait until Maven finishes downloading the dependencies.
 3. The service uses the model classes of the simulator. Right click on the service project > Build Path >
    Configure Build Path > Projects, select Classpath, click Add... and choose `fr.tp.inf112.projects.robotsim`.
-   The simulator must not depend on the service.
 4. Check that `libs/kafka/kafka-clients-3.8.1.jar` and `libs/kafka/slf4j-api-2.0.16.jar` are in the build path of the
    simulator (Libraries > Classpath). If not, add them with Add JARs. Do not mark them as exported in the Order and
    Export tab, the service gets its own Kafka and SLF4J versions from Maven.
-5. Project > Clean on both projects. The Problems view should have no errors.
+5. Project > Clean on both projects. 
 
 ## Running the event-driven version
 
@@ -58,7 +57,7 @@ Start these in this order and leave them running:
    `events localhost 8889 localhost 8080`).
 
 In the simulator window: File > Save Canvas, with a name that ends in `.factory` (for example `test.factory`), then
-Animation > Start Animation. The robots move on the screen. Animation > Stop Animation stops them.
+Animation > Start Animation. 
 
 The service sends the whole factory to the Kafka topic `simulation-<factory id>` every time it changes. To see the
 events outside the simulator:
