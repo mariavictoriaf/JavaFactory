@@ -1,7 +1,7 @@
 # Robotic Factory
 
 Course project in four stages: robot threads and locks, logging and remote persistence, JSON and a simulation
-microservice, and event-driven simulation with Kafka. This is the final version (stage 4).
+microservice, and event-driven simulation with Kafka. 
 
 ## Folders
 
